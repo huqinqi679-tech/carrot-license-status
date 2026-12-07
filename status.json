@@ -1,7 +1,5 @@
 {
   "version": 1,
-  "revoked_machines": [
-    "DEMO0-DEMO-00000-00000-00000"
-  ],
+  "revoked_machines": [],
   "revoked_customers": []
 }
